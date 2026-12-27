@@ -19,7 +19,7 @@ From January 2027 I am an assistant professor in the Department of Mechanical an
 
 My earlier work was on surfaces that take a requested shape ([*Science Advances*, 2023](https://doi.org/10.1126/sciadv.adg8019)), devices that stretch living cells ([*IEEE Transactions on Biomedical Engineering*, 2024](https://doi.org/10.1109/tbme.2023.3319013)) and printed touch sensors ([*Nature Communications*, 2025](https://doi.org/10.1038/s41467-025-63470-7)).
 
-I am hiring PhD students and postdocs. The PhD positions are fully funded and start in 2027. Master's students and undergraduates are welcome to get in touch too. The [lab site](https://wang5056.github.io/jues-lab/) says what to send.
+I am hiring PhD students and postdocs for my lab, the [SPiDER Lab](https://wang5056.github.io/jues-lab/): Soft, Physics-informed, Deployable, Embodied Robots. The PhD positions are fully funded and start in 2027. Master's students and undergraduates are welcome to get in touch too. The [lab site](https://wang5056.github.io/jues-lab/#join) says what to send.
 
 </div>
 </section>
@@ -28,7 +28,7 @@ I am hiring PhD students and postdocs. The PhD positions are fully funded and st
 <h2>What I work on</h2>
 <div markdown="1">
 
-Most robots have a body of fixed shape, so all the adapting is left to the controller. I design the two together: a body that can bend, stiffen and sense, and a controller trained around what that body can do. I call this body–brain co-intelligence.
+I want bio-inspired soft robots to do more than the animals they are modeled on, by adding engineering that no animal has. My method is body–brain co-intelligence. Most robots have a body of fixed shape, so all the adapting is left to the controller. I design the two together: a body that can bend, stiffen and sense, and a controller trained around what that body can do.
 
 The latest example, from my time as a postdoc, is LUART, a robot that inflates its limbs into stiff legs to walk and deflates them into flat flippers to swim. Simulators made for rigid robots cannot model soft limbs directly. We imitated the softness by varying the effective length and center of mass of rigid limbs, trained the walking gaits in that simulation, and ran them on the robot. This was work with [Rebecca Kramer-Bottiglio's group](https://www.eng.yale.edu/faboratory/) at Yale and Princeton. There is a [preprint on arXiv](https://doi.org/10.48550/arXiv.2512.07114).
 

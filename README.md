@@ -60,19 +60,11 @@ Open `_data/news.yml`, copy two lines, put them at the top, and delete the oldes
     - date: "Mar 2027"
       text: "What happened, in one sentence. [A link](https://example.org)"
 
-## Change the picture
+## The mark
 
-On the first page the cube can be turned with the mouse, a finger or the arrow keys (`assets/cube3d.js` and `cube.bin`); on slow machines the still picture stays.
-If you put another picture there, delete the line with `cube3d.js` in `_layouts/home.html`.
-
-The picture is `assets/img/cube-1500.jpg`, with three sizes for modern browsers beside it (`cube-900.webp`, `cube-1500.webp`, `cube-2200.webp`).
-It should be about square, on a white ground.
-
-- Quick way: save your picture as `assets/img/cube-1500.jpg`, and in `_includes/cube.html` delete the part from `<source` to the first `>`.
-- Better: make all four files, with the same names.
-
-Then change the description of the picture (`alt`) in `_layouts/home.html` and the credit line in `_includes/footer.html`.
-The small icons (`icon-48.png`, `icon-180.png`) and the image shown when somebody shares a link (`share.jpg`) are in the same folder.
+The picture on every page is the mark of the SPiDER Lab, `assets/img/spider.svg`. On the first page it stands at the right (`_layouts/home.html`), on the other pages at the lower left (`_layouts/page.html`).
+To put another picture there, change the file name in these two layouts.
+The small icons (`icon-48.png`, `icon-180.png`) and the image shown when somebody shares a link (`share.jpg`) are in `assets/img/`.
 
 ## Change a clip
 

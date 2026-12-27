@@ -26,15 +26,19 @@ a:hover{text-decoration-thickness:2px}
 nav a{color:var(--ink);text-decoration:none}
 nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
 
-/* The first window. The cube is sized by the window's width, so it always fills the right side and is cut by the edges.
-   Its lower corner hangs into the white below. */
-.window{position:relative;overflow:hidden;overflow:clip visible;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:var(--top) var(--edge)}
+/* The first window: name, links, and the lab's mark at the right */
+.window{position:relative;overflow:hidden;overflow:clip visible;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:var(--top) var(--edge)}
 .window header,.window nav{position:relative;z-index:1}
 .window h1{margin-left:-.05em;font-size:clamp(44px,5.4vw,104px);line-height:.95;font-weight:560;letter-spacing:-.03em}
 .window p{margin-top:1.05em;font-size:clamp(16px,1.36vw,26px);line-height:1.38}
+.lab{margin-top:clamp(22px,2vw,38px)}
+.lab a{display:inline-block}
+.lab img{width:auto;height:clamp(27px,2.15vw,42px);margin-left:-1px}
+.window .lab p{margin-top:.42em;font-size:clamp(14.5px,1.1vw,21px);line-height:1.36;color:var(--soft)}
+.lab b{font-weight:780;color:var(--ink)} /* S P i D E R */
 .window nav{font-size:clamp(17px,1.5vw,28px);line-height:1.52}
-#cube{--w:min(69vw,126vh);position:absolute;top:50%;right:calc(var(--w)*-.12);width:var(--w);transform:translateY(-50%)}
-#cube img{width:100%}
+.window .mark{position:absolute;top:50%;right:clamp(70px,11vw,260px);width:min(33vw,62vh);transform:translateY(-50%)}
+.window .mark img{width:100%}
 
 /* The first page, below that: headings at the left, text at the right */
 .home{padding:0 var(--edge)}
@@ -50,14 +54,13 @@ figcaption{margin-top:9px;font-size:.85rem;line-height:1.42;color:var(--soft)}
 button{padding:0;border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;text-underline-offset:.17em;cursor:pointer}
 .email{font-size:clamp(20px,1.6vw,26px)}
 
-/* Every other page: name, links and the cube at the left, cut by the window's left edge; text at the right */
+/* Every other page: name, links and the mark at the left, text at the right */
 .page{display:grid;grid-template-columns:var(--side) minmax(0,1fr);column-gap:var(--gap)}
 .side{position:sticky;top:0;height:100vh;overflow:hidden;padding:var(--top) 0 0 var(--edge)}
 .side .name{font-size:1.6rem;line-height:1;font-weight:640;letter-spacing:-.02em}
 .side .name a{color:inherit;text-decoration:none}
 .side nav{position:relative;z-index:1;margin-top:1.2rem;line-height:1.62}
-.slice{position:absolute;right:0;top:max(18.5rem,100vh - var(--side)*1.55);width:calc(var(--side)*1.8)}  /* its right half shows, and the window's bottom cuts it */
-.slice img{width:100%}
+.side .mark{position:absolute;left:var(--edge);bottom:var(--top);width:96px}
 .text{max-width:62rem;padding:var(--top) var(--edge) 0 0}
 .text h1{font-size:clamp(30px,2.65vw,48px);line-height:1.1;font-weight:560;letter-spacing:-.022em;margin-bottom:1.6rem}
 .text p{max-width:44rem}
@@ -84,21 +87,22 @@ footer p{max-width:46rem}
 footer p+p{margin-top:.9rem}
 .links a{margin-right:1.1em;white-space:nowrap}
 
-/* A click on a link slides the cube from the right of the first window to the left column, and keeps it there.
+/* A click on a link moves the mark from the right of the first window to the left column, and keeps it there.
    Browsers that cannot do this simply change the page. */
 @view-transition{navigation:auto}
-#cube,.slice{view-transition-name:cube}
-::view-transition-group(cube){animation-duration:.6s;animation-timing-function:cubic-bezier(.3,.7,.2,1);mix-blend-mode:multiply}
+.window .mark,.side .mark{view-transition-name:mark}
+::view-transition-group(mark){animation-duration:.6s;animation-timing-function:cubic-bezier(.3,.7,.2,1);mix-blend-mode:multiply}
 @media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 
-/* Phones, and windows taller than they are wide: name and links first, then the cube, then the text */
+/* Phones, and windows taller than they are wide: name and links first, then the mark, then the text */
 @media(max-width:760px),(max-aspect-ratio:1/1){
   nav ul{display:flex;flex-wrap:wrap;gap:0 18px}
   .window{display:block;min-height:0;padding-top:22px;padding-bottom:0}
   .window h1{font-size:54px}
   .window p{margin-top:12px;font-size:17px}
+  .lab{margin-top:20px}.lab img{height:29px}.window .lab p{margin-top:6px;font-size:15.5px}
   .window nav{margin-top:14px;font-size:17px;line-height:1.7}
-  #cube{position:relative;top:0;right:0;width:140vw;margin:18px 0 0 -14px;transform:none}
+  .window .mark{display:block;position:static;width:min(56vw,300px);margin:44px 0 0;transform:none}
   .home section{display:block;margin-top:64px}
   .home h2{margin-bottom:.8rem}
   .portrait{margin-bottom:28px}
@@ -111,8 +115,8 @@ footer p+p{margin-top:.9rem}
   .side nav{margin:.6rem var(--edge) 0}
   .text{padding:44px var(--edge) 0}
   .text footer{padding-bottom:0}
-  #cube,.slice{view-transition-name:none}
-  .slice{order:1;position:static;width:140vw;margin:34px 0 30px 6px}
+  .window .mark,.side .mark{view-transition-name:none}
+  .side .mark{order:1;position:static;width:84px;margin:44px var(--edge) 30px}
   .years{grid-template-columns:3.4rem minmax(0,1fr)}
   .years dt{white-space:normal}
   .years.news{grid-template-columns:5.2rem minmax(0,1fr)}
@@ -122,7 +126,7 @@ footer p+p{margin-top:.9rem}
 /* On paper: text only, without links to other pages or the picture */
 @media print{
   html{font-size:10.5pt}
-  nav,.skip,#cube,.slice,.clips,footer{display:none}
+  nav,.skip,.mark,.clips,footer{display:none}
   .window,.page{display:block;min-height:0}
   .side .name{margin:0 0 .5rem}
   .text{max-width:none;padding:0}

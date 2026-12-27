@@ -2,5 +2,4 @@
   {% unless page.url == "/" %}
   <p class="links"><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% for p in site.profiles %} <a href="{{ p.url | escape }}">{{ p.name }}</a>{% endfor %}</p>
   {% endunless %}
-  <p class="credit">The picture is a cube of clay, molded by hand and 3D-scanned, drawn from the 17,908 points published with our <a href="https://doi.org/10.1002/aisy.202400550">paper on SMNet</a> (<cite>Advanced Intelligent Systems</cite>, 2025). Red stands out, blue is pressed in.</p>
 </footer>

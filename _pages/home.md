@@ -15,7 +15,7 @@ redirect_from:
 I build soft robots that change shape, and the controllers that run them.
 {: .lead}
 
-From January 2027 I am an assistant professor in the Department of Mechanical and Aerospace Engineering at the University of Tennessee, Knoxville, and a member of its Foundational AI Cluster. Before that I was a postdoc with Rebecca Kramer-Bottiglio, first at Yale and from mid-2026 at Princeton. My PhD is from Purdue, with Alex Chortos, my master's from Shanghai Jiao Tong University and my bachelor's from Dalian University of Technology.
+I am an assistant professor in the Department of Mechanical and Aerospace Engineering at the University of Tennessee, Knoxville, and a member of its Foundational AI Cluster. Before that I was a postdoc with Rebecca Kramer-Bottiglio, first at Yale and from mid-2026 at Princeton. My PhD is from Purdue, with Alex Chortos, my master's from Shanghai Jiao Tong University and my bachelor's from Dalian University of Technology.
 
 My earlier work was on surfaces that take a requested shape ([*Science Advances*, 2023](https://doi.org/10.1126/sciadv.adg8019)), devices that stretch living cells ([*IEEE Transactions on Biomedical Engineering*, 2024](https://doi.org/10.1109/tbme.2023.3319013)) and printed touch sensors ([*Nature Communications*, 2025](https://doi.org/10.1038/s41467-025-63470-7)).
 
@@ -60,7 +60,7 @@ The latest example, from my time as a postdoc, is LUART, a robot that inflates i
 [{{ site.email }}](mailto:{{ site.email }})
 {: .email}
 
-Knoxville, Tennessee, from January 2027.
+Knoxville, Tennessee
 
 {% for p in site.profiles %}[{{ p.name }}]({{ p.url }}) {% endfor %}
 {: .links}

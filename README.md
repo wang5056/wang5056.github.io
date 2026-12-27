@@ -62,6 +62,9 @@ Open `_data/news.yml`, copy two lines, put them at the top, and delete the oldes
 
 ## Change the picture
 
+On the first page the cube can be turned with the mouse, a finger or the arrow keys (`assets/cube3d.js` and `cube.bin`); on slow machines the still picture stays.
+If you put another picture there, delete the line with `cube3d.js` in `_layouts/home.html`.
+
 The picture is `assets/img/cube-1500.jpg`, with three sizes for modern browsers beside it (`cube-900.webp`, `cube-1500.webp`, `cube-2200.webp`).
 It should be about square, on a white ground.
 

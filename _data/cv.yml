@@ -1,0 +1,105 @@
+# The CV page. Each part is a list, newest first. To add an item, copy three lines and put them at the top of its part.
+# Papers, talks, teaching, awards and service are not here: they have their own files and pages.
+
+appointments:
+  - year: "2027–"
+    title: "Assistant Professor (tenure track), University of Tennessee, Knoxville"
+    note: "Department of Mechanical and Aerospace Engineering. From January 2027."
+  - year: "2026"
+    title: "Postdoctoral Associate, Princeton University"
+    note: "Mechanical Engineering. Advisor: Rebecca Kramer-Bottiglio."
+  - year: "2024–2026"
+    title: "Postdoctoral Associate, Yale University"
+    note: "Mechanical Engineering and Materials Science. Advisor: Rebecca Kramer-Bottiglio."
+
+education:
+  - year: "2020–2024"
+    title: "PhD in Mechanical Engineering, Purdue University"
+    note: "West Lafayette, Indiana. Advisor: Alex Chortos. GPA 3.96/4.0."
+  - year: "2017–2020"
+    title: "MS in Mechanical Engineering, Shanghai Jiao Tong University"
+    note: "Shanghai, China. Advisors: Hao Wang and Genliang Chen. GPA 3.54/4.0; ranked 19th of 406 on grades and research together."
+  - year: "2013–2017"
+    title: "BS in Mechanical Engineering, Dalian University of Technology"
+    note: "Dalian, China. GPA 4.0/4.0; ranked 1st of 240 in the major."
+
+funding:
+  - year: "2024–2025"
+    title: "Toward A Deep Water Amphibious Robotic Turtle"
+    note: "ONR N00014-24-1-2162. Project researcher."
+  - year: "2024–2025"
+    title: "Fabric-Embedded Dynamic Sensing for Adaptive Exoskeleton Assistance"
+    note: "NSF 1954591. Project researcher."
+  - year: "2021–2024"
+    title: "The Role of Macroscopic Defects on Electromechanical Instability in Elastomer Dielectrics and Strategies for Mitigation"
+    note: "NSF 2301509. Main contributor to the proposal; project researcher."
+  - year: "2021–2024"
+    title: "Regulation of Hyaluronan Production and Function by Biomechanical Signals"
+    note: "NSF 2149946. Project researcher."
+  - year: "2021–2024"
+    title: "Emergent Mechanisms in Biology of Robustness, Integration & Organization (EMBRIO)"
+    note: "NSF BII 2120200. Project researcher."
+
+patents:
+  - year: "2021"
+    title: "System for shape error in-situ measurement of large-scale torus"
+    note: "U.S. patent 10,976,146. April."
+  - year: "2021"
+    title: "Method for shape error in-situ measurement of toruses"
+    note: "U.S. patent application 16/321,991. April."
+  - year: "2018"
+    title: "Single-input-multi-output control system and method based on magnetic coupling resonance"
+    note: "Chinese patent ZL 201811176743.9. November."
+  - year: "2018"
+    title: "Large span variable stiffness drive unit"
+    note: "Chinese patent ZL 201811131659.5. November."
+  - year: "2018"
+    title: "Flexible bionic gripper"
+    note: "Chinese patent ZL 201810741426.0. October."
+  - year: "2018"
+    title: "Large span rope driven measuring robot"
+    note: "Chinese patent ZL 201810741423.7. October."
+
+abstracts:
+  - year: "2024"
+    title: "Harnessing deep learning of point clouds for inverse control of 3D shape morphing"
+    note: "J. Wang, A. Chortos. Fast Machine Learning for Science Conference."
+  - year: "2023"
+    title: "A pneumatically controlled device for uniaxial and biaxial cell stretching"
+    note: "J. Wang, A. Chatterjee, C. M. Zigan, A. Chortos, D. D. Chan. Summer Biomechanics, Bioengineering, and Biotransport Conference (SB3C)."
+
+internships:
+  - year: "2020"
+    title: "Independent project, Shanghai Platform of Smart Manufacturing"
+    note: >
+      May to August 2020. Proposed an active and passive compliance control method with a non-contact coil and coaxial arrangement, and developed
+      an electromagnetic force control device with variable stiffness. Used it on a robot arm that grinds defects off car body surfaces.
+  - year: "2017–2019"
+    title: "One of three project leaders, Shanghai Jiao Tong University–Fraunhofer Smart Manufacturing Project Center"
+    note: "August 2017 to August 2019."
+    details:
+      - "Developed a digital twin of robot arms, mobile robots and a FESTO assembly line. Their data drove a virtual 3D model in OSG, shown through Unity in HoloLens, Microsoft’s mixed-reality glasses."
+      - "Created a myoelectric control system that moves a UR robot arm by the orientation of the user’s arm and feeds its data to the cyber-physical system (CPS). Designed a flexible bionic robot hand, and a myoelectric signal collector that controls its grasp."
+      - "Developed an assembly unit in which two UR robot arms work together; responsible for the trajectory planning and the data collector for the CPS."
+      - "Designed a modular product with 24 topologies. Refitted the FESTO line to assemble it and connected the line to the CPS, whose design I took part in."
+
+projects:
+  - year: "2022"
+    title: "Autonomous mobile robot"
+    note: >
+      January to May 2022, supervised by Nina Mahmoudian. Developed a mobile robot with SLAM and a camera that maps its surroundings by RRT exploration and
+      plans its route with A*, under ROS.
+  - year: "2018–2019"
+    title: "Intelligent assembly system for precision parts"
+    note: >
+      November 2018 to September 2019, supervised by Guoliang Chen. Designed a human–robot assembly system with machine vision and an automatic screwdriver. The camera guides
+      the robot arm to the target, the screwdriver drives the screw, and the component, equipment status and screw torque are recorded and uploaded to the CPS system.
+  - year: "2018"
+    title: "Automatic assembly line for electric vehicle batteries"
+    note: >
+      September to October 2018, supervised by Hao Wang and Andrea Matta. Created a 3D model of an automated battery assembly line, simulated in a virtual environment.
+  - year: "2015–2016"
+    title: "Cable tunnel inspection robot"
+    note: >
+      November 2015 to June 2016, supervised by Zhenyu Wu. Designed a mobile robot that drives itself through cable tunnels with SLAM and detects harmful gases. The local
+      government bought the robot and put it to use.

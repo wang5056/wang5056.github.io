@@ -1,0 +1,81 @@
+# Students mentored, newest first. To add one, copy three lines and put them at the top.
+
+- year: "2026"
+  title: "Hari Viswanathan, undergraduate, Yale"
+  note: "Sim2real and RL for a submerged swimming gait on an amphibious robotic turtle. Spring."
+
+- year: "2026"
+  title: "Brandon Lin, undergraduate, Yale"
+  note: "Waterproof design for an untethered amphibious robotic turtle. Spring."
+
+- year: "2025"
+  title: "Ao Jiang, master’s student, Yale"
+  note: "Stiffness change based on continuous jamming for better swimming locomotion. Fall."
+
+- year: "2025"
+  title: "Kyle Blanset, master’s student, Yale"
+  note: "“Wet-jamming” design for an amphibious robotic turtle. Fall."
+
+- year: "2025"
+  title: "Teresa Nguyen, undergraduate, Yale"
+  note: "A real2sim2real machine learning pipeline for smart suits for adults and toddlers. Summer and fall."
+
+- year: "2025"
+  title: "Gustavo Zotin Gomes de Oliveira, undergraduate, Yale"
+  note: "Waterproof design for an untethered amphibious robotic turtle. Summer and fall."
+
+- year: "2025"
+  title: "Evan Wang, high school summer intern, Yale"
+  note: "Deep waterproof design for a tethered amphibious robotic turtle. Summer."
+
+- year: "2025"
+  title: "Mujun Zhang, master’s student, Yale"
+  note: "Hardware design of the Learning Untethered Amphibious Robotic Turtle (LUART). Spring and summer."
+
+- year: "2024"
+  title: "Renkun Wang, early-stage PhD student, Purdue"
+  note: "Simulation of dielectric elastomer actuators with defects. Fall."
+
+- year: "2024"
+  title: "Jeonghoon Lee, master’s student, Purdue"
+  note: "Thermal extrusion for 3D core-shell nozzles. Spring to fall."
+
+- year: "2024"
+  title: "Forrest Zane Johnson, undergraduate, Purdue"
+  note: "Simulation of dielectric elastomer actuator fibers. Spring to fall."
+
+- year: "2023–2024"
+  title: "Abhinaba Bhattacharjee, PhD student, Purdue"
+  note: "Simulation of a robot-assisted indentation system. Fall 2023 to fall 2024."
+
+- year: "2023–2024"
+  title: "Vishwesh Krishnamurthy and Tienna Mariyah Mensah, undergraduates, Purdue"
+  note: "Miniaturized and scalable bi-directional cell stretcher. Summer 2023 to fall 2024."
+
+- year: "2023–2024"
+  title: "Dhirodaatto Sarkar, undergraduate, Purdue"
+  note: "Crosstalk analysis in passively addressed soft resistive heating arrays. Summer 2023 to fall 2024."
+
+- year: "2023–2024"
+  title: "Dhirodaatto Sarkar and Atulya Mohan, undergraduates, Purdue"
+  note: "Deep learning for strain field customization in a bioreactor with a dielectric elastomer actuator array. Summer 2023 to spring 2024."
+
+- year: "2023–2024"
+  title: "Pranav Parigi, undergraduate, Purdue"
+  note: "Passively addressed Peano-HASEL actuator arrays for baby massage. Summer 2023 to spring 2024."
+
+- year: "2023"
+  title: "Justin Rodriguez, summer research intern at Purdue, ISU undergraduate"
+  note: "Passively addressed shape morphing devices based on thermal actuator arrays. Summer."
+
+- year: "2023"
+  title: "Evan Wang, high school summer intern, Purdue"
+  note: "Peano-HASEL actuators with pressure sensor for a ventricular assist device. Summer."
+
+- year: "2022–2023"
+  title: "Alex Nguyen, master’s student, Purdue"
+  note: "Pneumatic compression cell stretcher for cardiovascular research. Fall 2022 to spring 2023."
+
+- year: "2021–2022"
+  title: "Enrico Setiawan, research intern, Purdue"
+  note: "Assembly of a direct ink writing 3D printer with a pneumatic extruder system. Fall 2021 to fall 2022."

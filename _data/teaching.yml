@@ -1,0 +1,25 @@
+# Courses, newest first. To add one, copy three lines and put them at the top.
+
+- year: "2027"
+  title: "MAE 363, System Dynamics"
+  note: "Instructor. University of Tennessee, Knoxville, undergraduate, spring."
+
+- year: "2024"
+  title: "Measurement and Control Systems II"
+  note: "Instructor. Purdue University, undergraduate, spring."
+
+- year: "2023"
+  title: "Measurement and Control Systems II"
+  note: "Lead teaching assistant. Purdue University, undergraduate, fall."
+
+- year: "2022"
+  title: "Dynamics II"
+  note: "Teaching assistant. Purdue University, undergraduate, spring."
+
+- year: "2018"
+  title: "Robotics"
+  note: "Teaching assistant. Shanghai Jiao Tong University, graduate, fall."
+
+- year: "2017"
+  title: "Senior Design"
+  note: "Teaching assistant. Dalian University of Technology, undergraduate, spring."

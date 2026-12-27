@@ -1,0 +1,5 @@
+{% comment %} A film and its caption. The film and its still have the same name in assets/video (name.mp4, name.jpg). {% endcomment %}
+<figure class="clip">
+  <video src="/assets/video/{{ include.name }}.mp4" poster="/assets/video/{{ include.name }}.jpg" width="1280" height="720" preload="none" muted loop playsinline controls aria-label="{{ include.shows }}"></video>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>

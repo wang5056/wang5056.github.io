@@ -1,0 +1,11 @@
+{% comment %}
+  A list with the years at the left. The items come from a file in _data. Each has a year, a title and a note
+  (and, if you like, a list of details). Used like this: include list.html items=site.data.awards
+{% endcomment %}
+{% assign last = "" %}
+<dl class="years{% if include.look %} {{ include.look }}{% endif %}">
+{% for item in include.items %}
+  {% if item.year != last %}<dt>{{ item.year }}</dt>{% assign last = item.year %}{% endif %}
+  <dd>{{ item.title | escape }}{% if item.note and item.note != "" %}&ensp;<span>{{ item.note | escape }}</span>{% endif %}{% for line in item.details %} <span>{{ line | escape }}</span>{% endfor %}</dd>
+{% endfor %}
+</dl>

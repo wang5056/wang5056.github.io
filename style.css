@@ -1,0 +1,133 @@
+/* Jue Wang's personal site. One typeface, one link color, no boxes, as on the lab site.
+   The colors and sizes that matter are in :root. */
+@font-face{font-family:"Libre Franklin";src:url(/assets/fonts/librefranklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url(/assets/fonts/librefranklin-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+:root{
+  --ink:#16181a;                          /* text */
+  --soft:#5a6066;                         /* second lines, captions, years */
+  --link:#1a5fb4;                         /* links, and nothing else */
+  --edge:clamp(20px,4.4vw,72px);          /* white margin at the left and right of the window */
+  --top:clamp(20px,5.6vh,60px);           /* the same at the top and bottom */
+  --side:clamp(270px,25.5vw,440px);       /* left column on every page except the first */
+  --gap:clamp(30px,3.8vw,72px);           /* between that column and the text */
+}
+*{box-sizing:border-box}
+html{font-size:clamp(103%,69% + .42vw,122%);-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 1rem/1.56 "Libre Franklin",Arial,Helvetica,sans-serif}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,p,ul,dl,dd,figure{margin:0}
+p{text-wrap:pretty}
+ul{padding:0;list-style:none}
+a{color:var(--link);text-underline-offset:.17em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:0;z-index:3;padding:10px 16px;background:#fff}
+.skip:focus{left:12px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+
+/* The first window. The cube is sized by the window's width, so it always fills the right side and is cut by the edges.
+   Its lower corner hangs into the white below. */
+.window{position:relative;overflow:hidden;overflow:clip visible;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:var(--top) var(--edge)}
+.window header,.window nav{position:relative;z-index:1}
+.window h1{margin-left:-.05em;font-size:clamp(44px,5.4vw,104px);line-height:.95;font-weight:560;letter-spacing:-.03em}
+.window p{margin-top:1.05em;font-size:clamp(16px,1.36vw,26px);line-height:1.38}
+.window nav{font-size:clamp(17px,1.5vw,28px);line-height:1.52}
+#cube{--w:min(69vw,126vh);position:absolute;top:50%;right:calc(var(--w)*-.12);width:var(--w);transform:translateY(-50%)}
+#cube img{width:100%}
+
+/* The first page, below that: headings at the left, text at the right */
+.home{padding:0 var(--edge)}
+.home section{display:grid;grid-template-columns:calc(var(--side) - var(--edge)) minmax(0,44rem) minmax(0,1fr);column-gap:var(--gap);margin-top:clamp(72px,8.6vw,136px)}
+.home section p+p{margin-top:1em}
+.home .lead{font-size:clamp(27px,2.5vw,40px);line-height:1.17;font-weight:560;letter-spacing:-.02em;text-wrap:balance}
+.home .lead+p{margin-top:1.3rem}
+.portrait img{width:min(100%,250px);border-radius:6px}
+.clips{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(20px,2.4vw,36px);margin-top:2.4rem}
+.clip video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;cursor:pointer}
+.clip video[src*="parms"]{filter:saturate(.4) brightness(.94)} /* calms the bright green bench */
+figcaption{margin-top:9px;font-size:.85rem;line-height:1.42;color:var(--soft)}
+button{padding:0;border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;text-underline-offset:.17em;cursor:pointer}
+.email{font-size:clamp(20px,1.6vw,26px)}
+
+/* Every other page: name, links and the cube at the left, cut by the window's left edge; text at the right */
+.page{display:grid;grid-template-columns:var(--side) minmax(0,1fr);column-gap:var(--gap)}
+.side{position:sticky;top:0;height:100vh;overflow:hidden;padding:var(--top) 0 0 var(--edge)}
+.side .name{font-size:1.6rem;line-height:1;font-weight:640;letter-spacing:-.02em}
+.side .name a{color:inherit;text-decoration:none}
+.side nav{position:relative;z-index:1;margin-top:1.2rem;line-height:1.62}
+.slice{position:absolute;right:0;top:max(18.5rem,100vh - var(--side)*1.55);width:calc(var(--side)*1.8)}  /* its right half shows, and the window's bottom cuts it */
+.slice img{width:100%}
+.text{max-width:62rem;padding:var(--top) var(--edge) 0 0}
+.text h1{font-size:clamp(30px,2.65vw,48px);line-height:1.1;font-weight:560;letter-spacing:-.022em;margin-bottom:1.6rem}
+.text p{max-width:44rem}
+h2{font-size:1.24rem;line-height:1.3;font-weight:640;letter-spacing:-.008em}
+.text h2{margin:3.6rem 0 1.1rem}
+.text h1+h2{margin-top:2.3rem}
+
+/* Lists with the years at the left. "short" puts the note on the same line as the title, if it fits. */
+.years{display:grid;grid-template-columns:7rem minmax(0,1fr);line-height:1.45}
+.years dt{grid-column:1;color:var(--soft);white-space:nowrap}
+.years dd,.years li{grid-column:2;margin-bottom:.95rem;text-wrap:pretty}
+.years dt:not(:first-child),.years dt:not(:first-child)+dd{margin-top:1rem}
+.years span{display:block;margin-top:.12rem;font-size:.92rem;line-height:1.5;color:var(--soft)}
+.years b{font-weight:560;color:var(--ink)}
+.years.short span{display:inline-block;margin-top:0}
+.years.short dd{margin-bottom:.5rem;text-wrap:wrap}
+.years.short dt:not(:first-child),.years.short dt:not(:first-child)+dd{margin-top:.35rem}
+.years.news dt:not(:first-child),.years.news dt:not(:first-child)+dd{margin-top:0}
+.text p+.years{margin-top:1.8rem}
+
+footer{margin-top:clamp(72px,8vw,120px);padding-bottom:var(--top);font-size:.85rem;line-height:1.5;color:var(--soft)}
+.home+footer{margin-left:calc(var(--side) + var(--gap));margin-right:var(--edge)}
+footer p{max-width:46rem}
+footer p+p{margin-top:.9rem}
+.links a{margin-right:1.1em;white-space:nowrap}
+
+/* A click on a link slides the cube from the right of the first window to the left column, and keeps it there.
+   Browsers that cannot do this simply change the page. */
+@view-transition{navigation:auto}
+#cube,.slice{view-transition-name:cube}
+::view-transition-group(cube){animation-duration:.6s;animation-timing-function:cubic-bezier(.3,.7,.2,1);mix-blend-mode:multiply}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+
+/* Phones, and windows taller than they are wide: name and links first, then the cube, then the text */
+@media(max-width:760px),(max-aspect-ratio:1/1){
+  nav ul{display:flex;flex-wrap:wrap;gap:0 18px}
+  .window{display:block;min-height:0;padding-top:22px;padding-bottom:0}
+  .window h1{font-size:54px}
+  .window p{margin-top:12px;font-size:17px}
+  .window nav{margin-top:14px;font-size:17px;line-height:1.7}
+  #cube{position:relative;top:0;right:0;width:140vw;margin:18px 0 0 -14px;transform:none}
+  .home section{display:block;margin-top:64px}
+  .home h2{margin-bottom:.8rem}
+  .portrait{margin-bottom:28px}
+  .portrait img{width:200px}
+  .clips{grid-template-columns:1fr}
+  .home+footer{margin-left:var(--edge)}
+  .page{display:flex;flex-direction:column;overflow:hidden}
+  .side{display:contents}
+  .side .name{margin:20px var(--edge) 0}
+  .side nav{margin:.6rem var(--edge) 0}
+  .text{padding:44px var(--edge) 0}
+  .text footer{padding-bottom:0}
+  #cube,.slice{view-transition-name:none}
+  .slice{order:1;position:static;width:140vw;margin:34px 0 30px 6px}
+  .years{grid-template-columns:3.4rem minmax(0,1fr)}
+  .years dt{white-space:normal}
+  .years.news{grid-template-columns:5.2rem minmax(0,1fr)}
+  .years.short span{display:block}
+  .years.short dd{margin-bottom:.95rem}
+}
+/* On paper: text only, without links to other pages or the picture */
+@media print{
+  html{font-size:10.5pt}
+  nav,.skip,#cube,.slice,.clips,footer{display:none}
+  .window,.page{display:block;min-height:0}
+  .side .name{margin:0 0 .5rem}
+  .text{max-width:none;padding:0}
+  .years{grid-template-columns:6.6rem minmax(0,1fr)}
+  .years dt{white-space:nowrap}
+  h2{break-after:avoid}
+  .years dd,.years li{break-inside:avoid}
+}

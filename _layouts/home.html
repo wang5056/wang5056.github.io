@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% comment %} The first window: name, where, links and the picture, and nothing else. The text below it is in _pages/home.md. {% endcomment %}
+<div class="window">
+  <header>
+    <h1>{{ site.title }}</h1>
+    <p>Assistant Professor<br>Mechanical and Aerospace Engineering<br>University of Tennessee, Knoxville<br>from January 2027</p>
+  </header>
+  {% include nav.html %}
+  <div id="cube">{% include cube.html alt="A cube with dents and bumps, drawn as thousands of short strokes: blue where the surface is pressed in, red where it stands out" %}</div>
+</div>
+
+<main id="main" class="home">
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="/assets/clips.js"></script>

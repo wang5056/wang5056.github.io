@@ -1,0 +1,32 @@
+---
+layout: page
+title: CV
+permalink: /cv/
+description: "Curriculum vitae of Jue Wang: appointments, education, funding, patents and engineering projects."
+redirect_from:
+  - /resume
+  - /resume-json
+  - /cv-json/
+---
+<p><a href="/publications/">Publications</a>, <a href="/talks/">talks</a>, <a href="/teaching/">teaching</a> and <a href="/awards/">awards</a> have their own pages at wang5056.github.io. Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+
+<h2>Appointments</h2>
+{% include list.html items=site.data.cv.appointments %}
+
+<h2>Education</h2>
+{% include list.html items=site.data.cv.education %}
+
+<h2>Funding</h2>
+{% include list.html items=site.data.cv.funding %}
+
+<h2>Patents</h2>
+{% include list.html items=site.data.cv.patents %}
+
+<h2>Conference abstracts</h2>
+{% include list.html items=site.data.cv.abstracts %}
+
+<h2>Internships</h2>
+{% include list.html items=site.data.cv.internships %}
+
+<h2>Engineering projects</h2>
+{% include list.html items=site.data.cv.projects %}

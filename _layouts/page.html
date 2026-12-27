@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% comment %} Every page except the first: name, links and the picture at the left, the text at the right. {% endcomment %}
+<div class="page">
+  <header class="side">
+    <p class="name"><a href="/">{{ site.title }}</a></p>
+    {% include nav.html %}
+    <div class="slice">{% include cube.html alt="" %}</div>
+  </header>
+  <div class="text">
+    <main id="main">
+      <h1>{{ page.title }}</h1>
+{{ content }}
+    </main>
+    {% include footer.html %}
+  </div>
+</div>

@@ -1,49 +1,48 @@
 ---
-layout: archive
-title: "Publications"
+layout: page
+title: Publications
 permalink: /publications/
-author_profile: true
+description: Papers by Jue Wang on soft robots, shape-morphing surfaces, 3D printing and control, newest first.
+# Old addresses of single papers. Leave them here, so that links from elsewhere keep working.
+redirect_from:
+  - /publication/2018-06-01-programmable-surface-ionic-actuator
+  - /publication/2019-08-01-wireless-power-simo-parallel-robot
+  - /publication/2020-01-01-on-machine-measurement
+  - /publication/2020-07-01-two-limb-manipulator
+  - /publication/2021-01-01-wireless-multiplexing
+  - /publication/2022-01-01-programmable-surface
+  - /publication/2022-05-01-control-strategies-soft-robots
+  - /publication/2023-01-01-parms
+  - /publication/2023-12-01-bioinspired-origami-actuator
+  - /publication/2024-01-01-crosstalk-analysis
+  - /publication/2024-01-01-deep-learning-strain-field
+  - /publication/2024-03-01-pneumatic-cell-stretching
+  - /publication/2024-09-01-performance-metrics-shape-morphing
+  - /publication/2024-10-01-harnessing-deep-learning-point-clouds
+  - /publication/2024-11-01-3d-printing-biofabrication
+  - /publication/2025-06-01-thermally-elongated-nozzles-diw
+  - /publication/2025-09-01-hybrid-3d-printing-afferents
 ---
+{% comment %} One file per paper in _publications. {% endcomment %}
+<p>Also on <a href="{{ site.profiles[0].url | escape }}">Google Scholar</a>, and as one <a href="/files/JueWang_publications.bib">BibTeX file</a>.</p>
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+{% assign last = "" %}
+{% assign papers = site.publications | sort: "date" | reverse %}
+<dl class="years">
+{% for p in papers %}
+  {% assign year = p.date | date: "%Y" %}
+  {% if year != last %}<dt>{{ year }}</dt>{% assign last = year %}{% endif %}
+  {% capture where %}<cite>{{ p.venue | escape }}</cite>{% if p.details %}, {{ p.details }}{% endif %}{% endcapture %}
+  <dd>{{ p.title | escape }}
+    <span>{{ p.authors | replace: "J. Wang", "<b>J. Wang</b>" | replace: ". ", ".&nbsp;" }}. {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ where }}</a>{% else %}{{ where }}{% endif %}{% if p.pdf %}&ensp;<a href="/files/{{ p.pdf | uri_escape }}">PDF</a>{% endif %}{% if p.note %}. {{ p.note }}{% endif %}</span></dd>
+{% endfor %}
+</dl>
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-<h2>Under Review / In Preparation</h2><hr />
-<p style="color:#777;font-size:0.9em;">Manuscripts available upon request.</p>
-
-<div class="list__item">
-  <article class="archive__item">
-    <p><strong>Jue Wang</strong>, Mingsong Jiang, Luis Ramirez, Bilige Yang, Mujun Zhang, Esteban Figueroa, Rebecca Kramer-Bottiglio. "Surrogate Compliance Modeling Enables Reinforcement Learned Locomotion Gaits for Soft Robots." <i>Science Robotics</i> (under peer-review). <a href="https://doi.org/10.48550/arXiv.2512.07114">arXiv</a></p>
-    <p>Rawan Omar, <strong>Jue Wang</strong>, Teresa Nguyen, Veronica Kushner, Julie Orlando, Laura Prosser, Celia Reina, David Cereceda, Rebecca Kramer-Bottiglio. "Calibration-free Fabric Wearable Motion Capture Across Users and Body Scales." <i>Nature Sensors</i> (under peer-review).</p>
-    <p>Bilige Yang, <strong>Jue Wang</strong>, Jiefeng Sun, Esteban Figueroa, Luis Ramirez, Brandon Lin, Mingsong Jiang, Erico Marroquin, Robert Bains, Frank Fish, Rebecca Kramer-Bottiglio. "Energy-aware Locomotive Adaptations for Efficient Cross-Domain Robotics." <i>Nature Machine Intelligence</i> (submitted).</p>
-    <p>Michael Sotzing, John Toribio, Pritish Aklujkar, Mina Lee, <strong>Jue Wang</strong>, Gregory Sotzing, Alex Chortos. "Recyclable Copper Composite Inks Processed at Low Temperature Enabled by Hemp-Derived Antioxidants." <i>Energy & Environmental Science</i> (submitted).</p>
-    <p><strong>Jue Wang</strong>, Luis Ramirez, Esteban Figueroa, Rebecca Kramer-Bottiglio. "Towards a Deep Water Amphibious Robotic Turtle Design." <i>RoboSoft</i> (under peer-review).</p>
-    <p><strong>Jue Wang</strong>, Luis Ramirez, et al., Rebecca Kramer-Bottiglio. "Real-to-Sim-to-Real Reinforcement Learning for Underwater Locomotion of an Amphibious Robotic Turtle." (in preparation).</p>
-    <p>Luis Ramirez, <strong>Jue Wang</strong>, et al., Rebecca Kramer-Bottiglio. "When Shape Morphing Is Worth It." (in preparation).</p>
-  </article>
-</div>
-
+<h2>Not yet published</h2>
+<p>Manuscripts are available on request.</p>
+<ul class="years">
+{% for p in site.data.manuscripts %}
+  <li>{{ p.title | escape }}
+    <span>{{ p.authors | replace: "J. Wang", "<b>J. Wang</b>" | replace: ". ", ".&nbsp;" }}. {{ p.status | capitalize | replace: " ", "&nbsp;" }}{% if p.link %}, <a href="{{ p.link }}">{{ p.link_text }}</a>{% endif %}</span></li>
+{% endfor %}
+</ul>

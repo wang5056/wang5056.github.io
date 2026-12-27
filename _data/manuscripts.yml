@@ -1,0 +1,28 @@
+# Work not yet published. When a paper comes out, delete its lines here and add a file in _publications.
+# Leave out anything that is under double-blind review.
+
+- status: "preprint"
+  authors: "J. Wang, M. Jiang, L. Ramirez, B. Yang, M. Zhang, E. Figueroa, W. Yan, R. Kramer-Bottiglio"
+  title: "Surrogate compliance modeling enables reinforcement learned locomotion gaits for soft robots"
+  link: "https://doi.org/10.48550/arXiv.2512.07114"
+  link_text: "arXiv 2512.07114"
+
+- status: "under review"
+  authors: "R. Omar, J. Wang, T. Nguyen, V. Kushner, J. Orlando, L. Prosser, C. Reina, D. Cereceda, R. Kramer-Bottiglio"
+  title: "Calibration-free fabric wearable motion capture across users and body scales"
+
+- status: "submitted"
+  authors: "M. Sotzing, J. Toribio, P. Aklujkar, M. Lee, J. Wang, G. Sotzing, A. Chortos"
+  title: "Recyclable copper composite inks processed at low temperature enabled by hemp-derived antioxidants"
+
+- status: "in preparation"
+  authors: "B. Yang, J. Wang, J. Sun, E. Figueroa, L. Ramirez, B. Lin, M. Jiang, E. Marroquin, R. Baines, F. Fish, R. Kramer-Bottiglio"
+  title: "Energy-aware locomotive adaptations for efficient cross-domain robotics"
+
+- status: "in preparation"
+  authors: "J. Wang, L. Ramirez, et al., R. Kramer-Bottiglio"
+  title: "Real-to-sim-to-real reinforcement learning for underwater locomotion of an amphibious robotic turtle"
+
+- status: "in preparation"
+  authors: "L. Ramirez, J. Wang, et al., R. Kramer-Bottiglio"
+  title: "When shape morphing is worth it"

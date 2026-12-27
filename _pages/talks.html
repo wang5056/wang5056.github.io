@@ -1,16 +1,43 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: page
+title: Talks
 permalink: /talks/
-author_profile: true
+description: Invited talks and conference presentations by Jue Wang, newest first.
+# Old addresses of single talks. Leave them here, so that links from elsewhere keep working.
+redirect_from:
+  - /talks/2014-03-01-talk-4/
+  - /talks/2014-03-01-talk-5/
+  - /talks/2014-03-01-talk-6/
+  - /talks/2014-03-01-talk-7/
+  - /talks/2014-03-01-talk-8/
+  - /talks/2024-04-02-talk-squishy/
+  - /talks/2024-04-03-talk-woodlab/
+  - /talks/2024-04-14-talk-robosoft-ws24/
+  - /talks/2025-05-23-talk-icra-ws/
+  - /talks/2025-06-15-talk-fudan/
+  - /talks/2025-10-20-talk-iros-ws/
+  - /talks/2026-02-10-talk-utk/
+  - /talks/2026-02-20-talk-uta/
+  - /talks/2026-03-01-talk-uab/
+  - /talks/2026-04-01-talk-robosoft-ws/
+  - /talks/2026-04-02-talk-robosoft26/
+  - /talks/2026-05-01-talk-princeton/
+  - /talks/2026-10-29-talk-ncsu/
+  - /talks/2026-11-05-talk-vanderbilt/
+  - /talks/2026-11-18-talk-utk-seminar/
 ---
-
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+{% comment %} One file per talk in _talks. {% endcomment %}
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% assign kinds = "invited,conference" | split: "," %}
+{% for kind in kinds %}
+<h2>{% if kind == "invited" %}Invited talks{% else %}Conference presentations{% endif %}</h2>
+{% assign last = "" %}
+<dl class="years">
+{% for t in talks %}{% if t.type == kind %}
+  {% assign year = t.date | date: "%Y" %}
+  {% if year != last %}<dt>{{ year }}</dt>{% assign last = year %}{% endif %}
+  <dd>{{ t.venue | escape }}
+    <span>{{ t.title | escape }}. {% if t.place != "" %}{{ t.place | replace: " ", "&nbsp;" }},&nbsp;{% endif %}{{ t.date | date: "%B %-d" }}.{% if t.slides %} <a href="/files/{{ t.slides | uri_escape }}">Slides</a>{% endif %}</span></dd>
+{% endif %}{% endfor %}
+</dl>
 {% endfor %}

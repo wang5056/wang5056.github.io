@@ -1,9 +1,8 @@
 ---
-title: "Hybrid 3D Printing of Bio-inspired Artificial Slowly Adapting Type II Afferents"
-collection: publications
-category: manuscripts
-permalink: /publication/2025-09-01-hybrid-3d-printing-afferents
+title: "Hybrid 3D printing of bio-inspired artificial slowly adapting type II afferents"
+authors: "M. Lee, M. Sotzing, J. Wang, A. Chortos"
+venue: "Nature Communications"
+details: "16, 8513"
 date: 2025-09-01
-venue: 'Nature Communications'
-citation: 'Lee, Mina and Sotzing, Michael and Wang, Jue and Chortos, Alex. (2025). "Hybrid 3D Printing of Bio-inspired Artificial Slowly Adapting Type II Afferents." <i>Nature Communications</i>, 16, 8513.'
+doi: "10.1038/s41467-025-63470-7"
 ---

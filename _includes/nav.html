@@ -1,0 +1,8 @@
+{% comment %} The links come from _data/navigation.yml. {% endcomment %}
+<nav aria-label="Main">
+  <ul>
+    {% for link in site.data.navigation %}
+    <li><a href="{{ link.url }}"{% if link.url == page.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>

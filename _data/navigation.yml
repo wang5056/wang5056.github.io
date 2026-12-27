@@ -1,36 +1,14 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
+# The links under the name, in this order, on every page.
 
-main:
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Talks"
-    url: /talks/    
-
-  - title: "Teaching and Mentoring"
-    url: /teaching/    
-    
-  - title: "Awards"
-    url: /portfolio/
-        
-  - title: "Academic and Outreach Service"
-    url: /year-archive/
-    
-  - title: "CV"
-    url: /cv/
-
-  - title: "Lab"
-    url: https://wang5056.github.io/jues-lab/
-    
-  # - title: "CV"
-  #   url: /cv-json/
-    
-  # - title: "Guide"
-  #   url: /markdown/
+- title: "Publications"
+  url: /publications/
+- title: "Talks"
+  url: /talks/
+- title: "Teaching"
+  url: /teaching/
+- title: "Awards and service"
+  url: /awards/
+- title: "CV"
+  url: /cv/
+- title: "Lab"
+  url: https://wang5056.github.io/jues-lab/

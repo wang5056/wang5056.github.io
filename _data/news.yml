@@ -1,0 +1,26 @@
+# News on the home page, newest first. To add an item, copy two lines and put them at the top.
+# Keep six to eight and delete the oldest. A link is written [words](address).
+
+- date: "Jan 2027"
+  text: "I start at the University of Tennessee, Knoxville, and teach MAE 363, System Dynamics, this spring."
+
+- date: "Nov 2026"
+  text: "Seminar at UT Knoxville, “Body–brain co-intelligence for soft robotics,” after online talks for NC State and Vanderbilt."
+
+- date: "Oct 2026"
+  text: "Rising Stars talk at the Northeast Robotics Colloquium in Princeton."
+
+- date: "Sep 2026"
+  text: "“When Muscles Think,” a workshop at IROS on embodied intelligence in biological and robotic actuation. I was one of the organizers."
+
+- date: "Jun 2026"
+  text: "Our paper on fine printing nozzles, drawn out by heat, is out in [*npj Advanced Manufacturing*](https://doi.org/10.1038/s44334-026-00092-x)."
+
+- date: "Apr 2026"
+  text: "Best Extended Abstract Award at RoboSoft in Kanazawa, Japan."
+
+- date: "Mar 2026"
+  text: "Talks at UT Knoxville and UT Arlington in February, and at UA Birmingham in March."
+
+- date: "Sep 2025"
+  text: "Mina Lee, Michael Sotzing, Alex Chortos and I publish a printed artificial touch receptor in [*Nature Communications*](https://doi.org/10.1038/s41467-025-63470-7)."

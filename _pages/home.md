@@ -34,7 +34,7 @@ The latest example, from my time as a postdoc, is LUART, a robot that inflates i
 
 </div>
 <div class="clips">
-{% include clip.html name="land" shows="The simulated robot and the real one walk, turn and crawl side by side" caption="LUART on land: the same gaits in simulation and on the robot. 2× speed." %}
+{% include clip.html name="land" shows="The simulated robot and the real one walk side by side. Then the robot walks and crawls on mud and gravel, crosses grass, crawls under a branch and stands up on a road" caption="LUART on land: in simulation and on the robot, then on mud, gravel and outdoors. 2 to 4× speed." %}
 {% include clip.html name="swim" shows="The robot swims under the surface of a deep tank, past a sunken aircraft, and dives to a small ball" caption="LUART in water: a deep tank, then a dive to a target. The swimming gaits are designed by hand, not learned. 3 to 5× speed." %}
 {% include clip.html name="parms" shows="A black sheet with white stripes, on a white stand, bends from one shape into another" caption="PARMS, a sheet of ionic actuators, going from one target surface to the next. 8× speed. PhD work with Michael Sotzing, Mina Lee and Alex Chortos, Purdue." %}
 </div>

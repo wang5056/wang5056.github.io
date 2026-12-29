@@ -1,11 +1,17 @@
 # News on the home page, newest first. To add an item, copy two lines and put them at the top.
-# Keep six to eight and delete the oldest. A link is written [words](address).
+# Keep about ten and delete the oldest. A link is written [words](address).
 
 - date: "Jan 2027"
-  text: "I start at the University of Tennessee, Knoxville, and teach MAE 363, System Dynamics, this spring."
+  text: "I start at the University of Tennessee, Knoxville, and teach MAE 449 this spring."
 
 - date: "Nov 2026"
-  text: "Seminar at UT Knoxville, “Body–brain co-intelligence for soft robotics,” after online talks for NC State and Vanderbilt."
+  text: "Seminar at UT Knoxville: “Body–brain co-intelligence for soft robotics.”"
+
+- date: "Nov 2026"
+  text: "Online talk at Vanderbilt University: “Body–brain co-intelligence for soft robotics.”"
+
+- date: "Oct 2026"
+  text: "Online talk at NC State University: “Body–brain co-intelligence for soft robotics.”"
 
 - date: "Oct 2026"
   text: "Rising Stars talk at the Northeast Robotics Colloquium in Princeton."

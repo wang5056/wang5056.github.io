@@ -17,7 +17,7 @@ I build soft robots that change shape, and the controllers that run them.
 
 I am an assistant professor in the Department of Mechanical and Aerospace Engineering at the University of Tennessee, Knoxville, and a member of its Foundational AI Cluster. Before that I was a postdoc with Rebecca Kramer-Bottiglio, first at Yale and from mid-2026 at Princeton. My PhD is from Purdue, with Alex Chortos, my master's from Shanghai Jiao Tong University and my bachelor's from Dalian University of Technology.
 
-My earlier work was on surfaces that take a requested shape ([*Science Advances*, 2023](https://doi.org/10.1126/sciadv.adg8019)), devices that stretch living cells ([*IEEE Transactions on Biomedical Engineering*, 2024](https://doi.org/10.1109/tbme.2023.3319013)) and printed touch sensors ([*Nature Communications*, 2025](https://doi.org/10.1038/s41467-025-63470-7)).
+My earlier work was on surfaces that take a requested shape ([*Science Advances*, 2023](https://doi.org/10.1126/sciadv.adg8019)), ways to compare devices that change shape ([*Nature Reviews Materials*, 2024](https://doi.org/10.1038/s41578-024-00714-w)) and devices that stretch living cells ([*IEEE Transactions on Biomedical Engineering*, 2024](https://doi.org/10.1109/tbme.2023.3319013)).
 
 I am hiring PhD students and postdocs for my lab, the [SPiDER Lab](https://wang5056.github.io/jues-lab/): Soft, Physics-informed, Deployable, Embodied Robots. The PhD positions are fully funded and start in 2027. Master's students and undergraduates are welcome to get in touch too. The [lab site](https://wang5056.github.io/jues-lab/#join) says what to send.
 
@@ -34,8 +34,8 @@ The latest example, from my time as a postdoc, is LUART, a robot that inflates i
 
 </div>
 <div class="clips">
-{% include clip.html name="walking" shows="The simulated robot and the real one walk side by side" caption="LUART walking: the same gaits in simulation and on the robot. 2× speed." %}
-{% include clip.html name="underwater" shows="The robot paddles just under a rippling water surface" caption="LUART just under the surface of a deep tank. The swimming gait is designed by hand, not learned. About 2.7× speed." %}
+{% include clip.html name="land" shows="The simulated robot and the real one walk, turn and crawl side by side" caption="LUART on land: the same gaits in simulation and on the robot. 2× speed." %}
+{% include clip.html name="swim" shows="The robot swims under the surface of a deep tank, past a sunken aircraft, and dives to a small ball" caption="LUART in water: a deep tank, then a dive to a target. The swimming gaits are designed by hand, not learned. 3 to 5× speed." %}
 {% include clip.html name="parms" shows="A black sheet with white stripes, on a white stand, bends from one shape into another" caption="PARMS, a sheet of ionic actuators, going from one target surface to the next. 8× speed. PhD work with Michael Sotzing, Mina Lee and Alex Chortos, Purdue." %}
 </div>
 </section>
